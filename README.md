@@ -40,7 +40,7 @@ pip install -r requirements.txt
 4. **Start JupyterLab**
 
 ```bash
-jupyter lab
+jupyter notebook
 ```
 
 ---
@@ -53,7 +53,8 @@ solar-challenge-week0/
 │   └── workflows/
 │       └── ci.yml
 ├── notebooks/
-│   └── README.md
+│   └── benin_eda.ipynb
+│    └── README.md
 ├── scripts/
 │   └── README.md
 ├── src/
